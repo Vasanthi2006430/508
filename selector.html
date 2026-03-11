@@ -1,0 +1,125 @@
+ <!DOCTYPE html>
+<html>
+<head>
+   <title> css selector forms </title>
+<style>
+     /*-----*/
+/* 1.simple selector */
+/* elements selector */
+h2{
+color:brown;
+}
+/* id selector */
+#title{
+color:blue;
+font_size:25px;
+}
+/* class selector */
+.highlight{
+background_color:yellow;
+}
+/* group selector */
+h3.p{
+color:green;
+}
+/* universal selector */
+*{
+font_family:Arial;
+}
+/*-------*/
+/* descendent selector */
+div p{
+color:purple;
+}
+/*child selector */
+<div>span{
+color:red;
+}
+/* adjecent sibling selector */
+hutp{
+background_color:light blue;
+}
+/* general sibling selector */
+h5 NP{
+border:1px solid gray;
+}
+/*-------*/
+/* 3.pseudo class selector */
+/*---------*/
+a:hover{
+color:red;
+}
+input:focus{
+border:2px solid blue;
+}
+li:first_child{
+color:orange;
+}
+li:last_child{
+color:teal;
+}
+/*-----------*/
+/* 4.pseudo_element selectors */
+/*-----------*/
+p::first_letter{
+font_size:30px;
+color:red;
+}
+p::first_line{
+font_weightL:blod;
+}
+.box::before{
+content:"prefix->";
+color:blue;
+}
+.box::after{
+content:"<-suffix";
+color:red;
+}
+/*-------*/
+/* 5.attribute selectors */
+/*-------*/
+/* element with title attribute */
+p[title]{
+background_color:light gray;
+}
+/* specification attribute value */
+input(type="text"){
+background_color:#f7e9b8;
+}
+/*attribute starts with */
+a[href^="https"]{
+font_weight:blood;
+}
+</style>
+</head>
+<body>
+<h1 id="title">css selectors deminstration</h1>
+<p class="highlight"> this paragraph uses a class selector</p>
+<h3> grouped selector applied here</h3>
+<h2>combinator selector </h2>
+<div>
+<h4> heading for adjecent sibling </h4>
+<p> this is a descendent selector(divp).</p>
+<span> this is a child selector (div>span)</div>
+<h4> heading for adjecent sibling </h4>
+<p> this is a descedent selector(divp).</p>
+<h5> heading for general sibling</h5>
+<p> general sibling selector applies here (h5~p)</p>
+<h2>pseudo_class selector</h2>
+<a href ="https:\\Example.com">hovever this link </a>
+<br> <br>
+<input type="text" place holder="focus on me">
+<ul>
+<li> first item </li>
+<li> middle item </li>
+<li> lost item </li>
+</ul>
+<h2>pseudo_element selector</h2>
+<p class="box"> this is paragraph  demonstrates pseudo elements</p>
+<h2>attribute selectors </h2>
+<p title ="info">this paragraph uses the attribute selector (title).</p>
+<input type="text" place holder="attribute selector example">
+<a href="https://google.com"> secure link example</a>
+</body>
+</html>
